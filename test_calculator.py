@@ -1,4 +1,4 @@
-import pytest
+﻿import pytest
 from calculator import add, subtract, multiply, divide
 
 
@@ -16,3 +16,7 @@ def test_multiply():
 
 def test_divide():
     assert divide(10, 2) == 5
+
+
+def test_divide_non_integer():
+    assert divide(5, 2) == 2.5
